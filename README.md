@@ -1,54 +1,46 @@
 # Hi, I'm Ernest Kostevich 👋
 
-**Full-Stack Developer & AI Engineer** — Telegram Bots · AI Automation · Next.js MVPs
+**AI Assistants · Telegram Bots · Full-Stack Automation**
+Async, fixed-price delivery in **24–72h** · pay in **USDT** or **Telegram Stars**
 
 [![Portfolio EN](https://img.shields.io/badge/Portfolio-EN-000?style=for-the-badge&logo=vercel)](https://kostevich-ernest.vercel.app)
 [![Portfolio RU](https://img.shields.io/badge/Портфолио-RU-000?style=for-the-badge&logo=vercel)](https://ernest-kostevich.vercel.app)
-[![Telegram](https://img.shields.io/badge/Telegram-@Ernest__Kostevich-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/Ernest_Kostevich)
+[![Telegram](https://img.shields.io/badge/Telegram-@ErnKostevich-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/ErnKostevich)
 
-## 🔗 Live links
+🌐 [Portfolio (EN)](https://kostevich-ernest.vercel.app) · [Портфолио (RU)](https://ernest-kostevich.vercel.app) · 💬 Telegram [@ErnKostevich](https://t.me/ErnKostevich)
 
-- 🌐 **Portfolio (EN):** https://kostevich-ernest.vercel.app
-- 🌐 **Portfolio (RU):** https://ernest-kostevich.vercel.app
-- 💬 **Telegram:** [@Ernest_Kostevich](https://t.me/Ernest_Kostevich)
+## 🚀 Flagship & open-source
 
-## 🚀 Featured work
+| Project | What it is | Stack |
+|---|---|---|
+| **[Void](https://github.com/ErnestKostevich/void)** | AI workspace — my flagship project, 2,000+ tests | AI · full-stack |
+| **[web-monitor-alert-bot](https://github.com/ErnestKostevich/web-monitor-alert-bot)** | Self-hosted Telegram bot that monitors web pages, prices/JSON & RSS | aiogram v3 + SQLite · MIT |
+| **[booking-appointment-bot](https://github.com/ErnestKostevich/booking-appointment-bot)** | Self-hosted Telegram booking bot with double-booking protection & CSV export | aiogram v3 + SQLite · MIT |
+| **[Lumi](https://github.com/ErnestKostevich/Lumi)** | AI web app — cross-platform study companion | TypeScript |
 
-| Project | What it is |
+## 🤖 Turnkey commercial bot catalog
+
+9 ready-to-deploy templates, customized to your business:
+
+| | | |
+|---|---|---|
+| 📰 AI Channel Autoposter | ⭐ Stars / USDT Paywall | 📱 Mini App + Admin |
+| 👛 Crypto Wallet Tracker | 💬 AI Support & Lead Bot | 🔔 Web Monitor Alert |
+| 📅 Booking & Appointments | 📊 Channel Analytics | 🛒 Telegram Shop / Cart / Orders |
+
+## 💸 Pricing
+
+| Service | Price |
 |---|---|
-| **Disco AI** — [@AI_DISCO_BOT](https://t.me/AI_DISCO_BOT) | Production Telegram AI assistant · channel [@DiscoAI_AGENT](https://t.me/DiscoAI_AGENT) |
-| **[Lumi](https://github.com/ErnestKostevich/Lumi)** | Cross-platform 3D Pomodoro & study companion |
-| **[AltHub](https://github.com/ErnestKostevich/AltHub)** | Open-source Windows utility |
-| **Commercial Telegram bots** *(private)* | Automated USDT channel-access & subscription bot · real-time crypto & VC wallet tracker bot |
-| **Web apps** | ContentLoop · Bloom · Pluck |
+| Simple bot / fix | from **$39** (3,000 ₽) |
+| Turnkey bot in 24–72h | **$79–$149** (5,000–9,000 ₽) |
+| Custom bot / MVP | from **$249** (15,000 ₽) |
 
-## 🛠 Tech stack
+## 🛠 Stack
 
-Python (aiogram) · TypeScript · Next.js · Node.js · PostgreSQL · Telegram Bot API · AI APIs (OpenAI / Anthropic / Gemini / OpenRouter) · Vercel · Linux VPS
+Python (aiogram v3) · TypeScript · Next.js · Node.js · PostgreSQL / SQLite · Telegram Bot API & Mini Apps · LLM APIs · Vercel · Linux VPS
 
 ## 🤝 Work with me
 
-**Open for freelance:** Telegram bots, AI automation & MVP builds.
-👉 Message me on Telegram — [@Ernest_Kostevich](https://t.me/Ernest_Kostevich)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Send your task in one message — I reply with a fixed price and deadline.
+👉 Telegram: **[@ErnKostevich](https://t.me/ErnKostevich)**
